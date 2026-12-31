@@ -1,4 +1,4 @@
-# Observatoire immobilier — Les Deux Alpes
+# Observatoire immobilier
 
 Prototype Streamlit de suivi des ventes d'appartements issus des fichiers DVF officiels. Le tableau de bord filtre par code INSEE, surface et millésimes, puis affiche des statistiques agrégées.
 
