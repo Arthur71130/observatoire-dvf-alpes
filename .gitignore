@@ -1,0 +1,37 @@
+# Environnements Python
+.venv/
+.venv-*/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches et artefacts de tests / build
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Outils locaux non nécessaires au projet
+.agents/
+.claude/
+.idea/
+
+# Résultats générés / non utilisés par l’application
+result/
+
+# Fichiers macOS
+.DS_Store
